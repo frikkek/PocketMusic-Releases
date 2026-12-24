@@ -4,9 +4,9 @@ A light music player and launcher for old Android phones, with a year-2000 look.
 Pure Java, no libraries, an APK of about 100 KB.
 
 - 9 themes: CD deck, classic pocket players, glossy desktop looks and three "Amp" skins with a modular player
-- Songs, albums, artists, folders and playlists as a list or as blocks
+- Songs, albums, artists, folders, playlists and every menu as a list or as blocks
 - Speed and pitch in 1% steps, together or apart, and A-B repeat
-- Equalizer with presets, bass boost, live bars and a stereo visualizer
+- Own 10-band equalizer (31 Hz to 16 kHz) with presets and boost, live bars and a stereo visualizer
 - Playlists as plain .m3u8 files, favorites, search, sleep timer
 - Your own cover for folders and playlists
 - Recorder, calculator, calendar and shortcuts to the phone's apps
