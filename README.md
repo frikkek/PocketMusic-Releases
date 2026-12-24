@@ -1,0 +1,19 @@
+# PocketMusic
+
+A light music player and launcher for old Android phones, with a year-2000 look.
+Pure Java, no libraries, an APK of about 100 KB.
+
+- 9 themes: CD deck, classic pocket players, glossy desktop looks and three "Amp" skins with a modular player
+- Songs, albums, artists, folders and playlists as a list or as blocks
+- Speed and pitch in 1% steps, together or apart, and A-B repeat
+- Equalizer with presets, bass boost, live bars and a stereo visualizer
+- Playlists as plain .m3u8 files, favorites, search, sleep timer
+- Your own cover for folders and playlists
+- Recorder, calculator, calendar and shortcuts to the phone's apps
+- No ads, no account, no internet permission
+
+Works on Android 7.0 or newer. Made and tested on a Moto C Plus (Android 7, 1 GB of RAM).
+
+## Install
+Download the APK from [Releases](https://github.com/frikkek/PocketMusic-Releases/releases/latest) and open it on the phone. Android asks for permission to install from this source.
+To use it as the home screen, press Home and pick PocketMusic.
