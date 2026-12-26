@@ -25,7 +25,7 @@ To use it as the home screen, press Home and pick PocketMusic.
 The same player for the PC, in C++: one small .exe, no installer, no account, no internet.
 
 - Your music folders as a tree, as a list or as cover blocks, with search. Drop a folder on the library to add it
-- Opens songs from Windows like a classic player: a one-line mini player shows up right away, with a list that opens and closes below it and a button that sticks it to the top of the screen
+- Opens songs from Windows like a classic player: a small square mini player shows up right away, with cover, time, live bars and equalizer or pitch. The controls and the playlist fold away, a corner scales everything, and one button sticks it to the top of the screen
 - Everything resizes, and the library folds away
 - MP3, FLAC, WAV, OGG, OPUS, M4A, AAC, WMA, AIFF, MKA, AC3 and more
 - Speed and pitch, together or apart and kept for each song, and A-B repeat
